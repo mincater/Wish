@@ -1457,7 +1457,7 @@ function startShow(data, isPreview) {
   $('prize').textContent = data.g; $('foil').className = ''; $('foil').style.display = '';
   buildTree(); drawFoil(); $('treeLine').classList.remove('on'); $('tree').classList.remove('lit-all');
   splitLetters($('merry2'), 'Christmas'); $('toName2').textContent = data.n;
-  $('fmsg').textContent = 'With love, ' + data.f + '. May this season be full of warmth and light.';
+  $('fmsg').textContent = 'With warmth,-' + data.f + '. May this season be full of warmth and light.';
   $('thanks').href = 'https://wa.me/?text=' + encodeURIComponent(`Thank you for the Christmas surprise, ${data.f}! Merry Christmas!`);
   $('thanks').textContent = 'Say thank you to ' + data.f;
   goTo(0);
