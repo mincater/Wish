@@ -1,0 +1,2 @@
+# Wish
+A wishing page
